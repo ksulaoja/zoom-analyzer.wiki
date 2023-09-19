@@ -2,7 +2,7 @@ Sprint 1 Report
 ***
 Work load:
 
-Kristjan - 3h
+Kristjan - 3h \
 Paul -3h
 
 Actions done:\
