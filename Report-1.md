@@ -2,8 +2,9 @@ Sprint 1 Report
 ***
 Work load:
 
-Kristjan -\
-Paul -\
+Kristjan - 3h
+Paul -3h
+
 Actions done:\
 Selecting project and forming teams
 
