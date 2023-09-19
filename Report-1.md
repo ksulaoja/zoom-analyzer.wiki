@@ -5,7 +5,7 @@ Work load:
 Kristjan -\
 Paul -\
 Actions done:\
-Selecting project and forming teams \
+Selecting project and forming teams
 
 Retro:\
 Positive - Good project\
