@@ -10,8 +10,10 @@
 TOTAL 48.5h
 
 ### Kristjan
---?
+3h - Made subpage that shows recording data for one recording.
+4h - Data sending to frontend and smaller additions to frontend 
 1.5h - meeting with Paul
+TOTAL 8.5h
 
 
 ## Retro:
