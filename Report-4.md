@@ -7,7 +7,7 @@
 
 
 ### Kristjan
-fill
+8h - Wrote initial analyzer that analyses who spoke
 
 
 ## Retro:
