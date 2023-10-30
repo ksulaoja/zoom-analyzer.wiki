@@ -15,6 +15,7 @@ Positive - Got to test the recorder on a real meeting, found multiple bugs.
 Negative - Little time spent on project, other obligations had higher priority this sprint.
 
 ## Sprint 4 plan:
-Finish front-end for managing recordings
-Test different audio & video analyzing tools
+Finish front-end for managing recordings.
+
+Test different audio & video analyzing tools.
 
