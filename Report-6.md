@@ -7,8 +7,8 @@
 
 
 ### Kristjan
-1h - Meeting with Paul\
-7h - Added token support, changed style, etc. in frontend.
+1h - Frontend update\
+10h - Initial analyzer that uses speaker diarazation
 
 
 ## Retro:
@@ -16,5 +16,5 @@ Positive - Recording process basically finished.\
 Negative - Little time spent on project.
 
 ## Sprint 6 plan:
-Implement speaker diarization.
+Analyze view in frontend.
 
