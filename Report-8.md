@@ -8,7 +8,8 @@
 
 
 ### Kristjan
-
+1h - Meeting with Paul
+10h - add analyze automated start to project (lot of problems with local python, Paul finished it)
 ## Retro:
 Positive - Project finished.
 Negative - Didn't upload it to cloud, it has to be run locally. Speaker diarization isn't very advanced.
