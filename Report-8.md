@@ -8,7 +8,7 @@
 
 
 ### Kristjan
-1h - Meeting with Paul
+1h - Meeting with Paul.\
 10h - add analyze automated start to project (lot of problems with local python, Paul finished it)
 ## Retro:
 Positive - Project finished.
